@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "54354043174",
+    "project_id": "ambani-news-tv",
+    "storage_bucket": "ambani-news-tv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54354043174:android:420790d40fe9e51402e1e7",
+        "android_client_info": {
+          "package_name": "com.ambaninewstv.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "54354043174-j61sn8vrqfot7anusi5jvj1si26ovuo9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqV6rvqvp98CeAcBGmNnxEchJ7feqX2x4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "54354043174-j61sn8vrqfot7anusi5jvj1si26ovuo9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
